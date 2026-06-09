@@ -1,0 +1,107 @@
+{
+  "heading": "G9NZ_Transport in Plants",
+  "topics": [
+    {
+      "heading": "Transport in Plants",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["Identify and label the parts marked A, B, C, D, E, F, G, H and I in the diagram below showing the cross-section of a leaf. (3 marks)<br><img width='30%' src='./assests/images/2.png'><br>A: ______<br>B: ______<br>C: ______<br>D: ______<br>E: ______<br>F: ______<br>G: ______<br>H: ______<br>I: ______<br><br><i>Hint: Upper epidermis, Lower epidermis, Stomatal pore, Palisade mesophyll cells, Air space, Stomata, Spongy mesophyll cells, Guard cells, Vein (Xylem + Phloem) </i>"],
+          "input": ["","","","","","","","",""],
+          "answer": ["Guard cell","Stomatal pore","Stomata","Vein (Xylem + Phloem)","Upper epidermis","Palisade mesophyll cells","Spongy mesophyll cells","Air space","Lower mesophyll"]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["(a) What are stomata?<br>(b) Describe the structure of stomata.<br>(c) State two functions of stomata in plants. (5 marks)<br><i>Note: Draw a neat and well-labelled diagram of stomata to support your answer.</i>"],
+          "text_area": "",
+          "answer": ["(a) Stomata are tiny pores or openings found on the surface of leaves that allow gases to move into and out of the plant. <br><br>(b) Each stomata is a small opening in the leaf epidermis surrounded by two bean-shaped guard cells. The guard cells control the opening and closing of the stomata. <br><br>(c) Functions of stomata:<br>1. Through stomata, oxygen and carbon dioxide move in and out of the plant, similar to the way air enters and leaves our body through the nose. <br>2. Some of the water brought to the leaves by xylem tissue evaporates and leaves the plant as water vapour through the stomata. This process is called “transpiration”."]},
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["A plant is grown under different conditions.<br>Explain how changes in environmental factors can affect the rate of photosynthesis."],
+          "text_area": "",
+          "answer": ["<br>1. Light Intensity: If the light intensity increases, the rate of photosynthesis increases because the plant gets more light energy. However, after a certain point, the rate stops increasing because another factor becomes limiting.<br>2. Carbon Dioxide Concentration: If the carbon dioxide concentration increases, the rate of photosynthesis increases because more carbon dioxide is available for making food.<br>3. Water availability: If the plant does not get enough water, the rate of photosynthesis decreases because water is a raw material needed for photosynthesis.<br>4. Chlorophyll: If the plant has more chlorophyll, it can absorb more light energy, which increases the rate of photosynthesis. Less chlorophyll reduces the rate."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["(a) What is osmosis?<br>(b) Explain how osmosis helps plant roots absorb water from the soil. (3 marks)"],
+          "text_area": "",
+          "answer": ["(a) Osmosis is the movement of water molecules through a semi-permeable membrane from a region of lower solute concentration to a region of higher solute concentration until a balance is reached.<br>(b) The cell membranes of root cells act as semi-permeable membranes. Since the soil water usually has a lower concentration of dissolved substances than the cell sap inside the root cells, water moves from the soil into the roots by osmosis. This helps the plant absorb the water it needs for photosynthesis and other life processes."]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+           "question": ["Where is food made by plants stored, and in what form is it stored? (3 marks)"],
+          "text_area": "",
+          "answer": ["Food made by plants during photosynthesis may be used immediately or stored for later use. Since glucose dissolves easily in water, plants usually convert it into starch, which is made up of many glucose molecules joined together.<br>Plants store starch in different parts of the plant. For example, carrots, turnips, and kūmara (sweet potato) store food mainly in their roots, while potatoes store food in underground stems.<br>Therefore, food made by plants is stored in various plant parts, mainly in the form of starch."]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": ["Photosynthesis and respiration are important processes in plants.<br>(a) Explain how photosynthesis and respiration are opposite processes.<br>(b) Write the word equation for photosynthesis.<br>(c) Write the word equation for respiration. (2 marks)"],
+          "text_area": "",
+          "answer": ["(a) Photosynthesis and respiration are opposite processes because photosynthesis uses carbon dioxide and water to produce glucose and oxygen, while respiration uses glucose and oxygen to produce carbon dioxide, water, and energy. <br>(b) The word equation for photosynthesis:<br>Water + Carbon dioxide → Glucose + Oxygen<br>(c) The word equation for respiration:<br>Glucose + Oxygen → Carbon dioxide + Oxygen + Energy "]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["(a) Define transpiration. <br>(b) Explain one advantage of transpiration for plants. <br>(c) Explain one disadvantage of excessive transpiration for plants. (3 marks)"],
+          "text_area": "",
+          "answer": ["(a) Transpiration: Some of the water brought to the leaves by xylem tissue evaporates and leaves the plant as water vapour through the stomata. This process is called “transpiration”. <br><br>(b) Transpiration creates a transpiration pull, which helps transport water and dissolved minerals from the roots to the leaves. <br><br>(c) If transpiration is too high, the plant may lose water faster than it can absorb it, causing the plant to wilt and reducing its ability to carry out photosynthesis effectively."]
+        },
+        {
+          "questionNo": 8,
+          "section": "long",
+          "marks": 5,
+          "question": ["(a) What are carnivorous plants? <br>(b) Name two examples of carnivorous plants. (2 marks)"],
+          "text_area": "",
+          "answer": ["(a) Carnivorous (insectivorous) plants are plants that trap and digest insects or other small animals to obtain additional nutrients, especially when growing in nutrient-poor soil. <br>(b)Name of two carnivorous plants: <br>1. Venus flytrap<br>2. Pitcher plant"]
+        },
+        {
+          "questionNo": 9,
+          "section": "long",
+          "marks": 5,
+          "question": ["Photosynthesis is not carried out only by green plants.<br>Name two other organisms that can carry out photosynthesis. (2 marks)"],
+           "text_area": "",
+          "answer": ["Two other organisms that can carry out photosynthesis are:<br>1. Cyanobacteria<br>2. Euglenoids"]
+        },
+         {
+          "questionNo": 10,
+          "section": "long",
+          "marks": 5,
+          "question": "Differentiate between the functions of xylem and phloem tissues in plants.",
+          "type": "table",
+          "table": {
+            "columns": ["Xylem", "Phloem"],
+            "rows": [
+              ["", ""],
+              ["", ""]
+            ]
+          },
+          "answer": [
+            ["Transports water and dissolved minerals from the roots to the leaves.", "Transports dissolved glucose (food) produced during photosynthesis to other parts of the plant. "],
+            ["Movement is mainly upward.", "Movement can occur in both upward and downward directions."]
+          ]
+        },
+        {
+          "questionNo": 11,
+          "section": "long",
+          "marks": 5,
+          "question": ["Explain why Harakeke was an important plant for Māori people in New Zealand.<br>In your answer, include its uses for food, medicine, and weaving, and explain why Māori communities respected it.(5 marks)"],
+         "text_area": "",
+          "answer": ["Harakeke was an important plant for Māori people because it provided food, traditional medicine, and materials for everyday life. <br>The flowers produced sweet nectar that could be mixed into a drink and used as a source of energy. <br>For medicine, gum or sap from the leaves was used in rongoā Māori for headaches and digestive problems. <br>The roots could be chewed and prepared into ointments for skin infections, while baked leaves were used as dressings for wounds. <br>Harakeke was also important for weaving because the strong fibres called muka were used to make fishing nets, baskets, ropes, clothing, footwear, and ceremonial cloaks. <br>Māori communities respected Harakeke deeply because it was so useful and connected it with spiritual beliefs."]
+        }
+      ]
+    }
+  ]
+}
